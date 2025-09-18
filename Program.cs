@@ -15,13 +15,17 @@
             volvo.Color = "Green";
             volvo.Brand = "Volvo";
             volvo.MaxSpeed = 400;
-            volvo.HorsPower = 250;
+            volvo.HorsePower = 250;
 
             ferrari.ShowInfo();
             ferrari.Drive();
 
             volvo.ShowInfo();
             volvo.Drive();
+            volvo.Honk();
+            volvo.Fuel();
+
+            volvo.IsFasterThan();
         }
     }
 }

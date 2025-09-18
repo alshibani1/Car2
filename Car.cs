@@ -1,11 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Car2
+﻿namespace Car2
 {
+    public enum CarType
+    {
+        Electric,
+        Gasoline,
+        Diesel,
+        Hybrid
+    }
+
     internal class Car
     {
         public string Brand;
@@ -29,11 +31,29 @@ namespace Car2
         {
             Console.WriteLine("Beep Beep");
         }
-        public void Fuel() {
+        public void Fuel()
+        {
             Console.WriteLine($"Car is of type; {CarType}");
-            switch( CarType ) {
+            switch (CarType)
+            {
                 case CarType.Electric:
-                    Console.WriteLine("Electric fule")
+                    Console.WriteLine("Electric fuel");
+                    break;
+                    // Add other cases as needed
+            }
+        }
+        public void IsFasterThan(Car otherCar)
+        {
+            if (otherCar.MaxSpeed > MaxSpeed)
+            {
+                Console.WriteLine($"They are equal in speed");
+            }
+            else if (otherCar.MaxSpeed < MaxSpeed)
+            {
+                Console.WriteLine($"They are equal in speed");
+            }
+            else { 
+            }
+        }
     }
-
 }
